@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Anita Natalia</title>
+
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Aboreto&family=Aclonica&family=Agbalumo&family=Alegreya+SC:ital,wght@0,400;0,500;0,700;0,800;0,900;1,400;1,500;1,700;1,800;1,900&family=Allura&family=Almendra+SC&family=Beau+Rivage&family=Berkshire+Swash&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+
+    <!-- Remix Icon -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet"/>
+
+    <!-- Style -->
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+        <div class="navbar-logo">
+          <img src="img/logo.png" alt="">
+        </div>
+        <div class="navbar-nav">
+          <a href="#Home">Home</a>
+          <a href="#About">About Me</a>
+          <a href="#Project">Project</a>
+          <a href="#Contact">Contact</a>
+        </div>
+
+        <div class="hamburger-menu" id="hamburger-menu">
+          <a href="#" id="hamburger-menu"><i class="ri-menu-line"></i></a>
+        </div>
+    </nav>
+  </header>
+  <main>
+  <!-- Hero Section -->
+    <section id="Home">
+      <article class="hero">
+          <div class="content">
+            <p>Hi, I'm</p>
+            <h1>Anita Natalia</h1>
+            <p>I'm a front-end web developer enthusiast based in Bandung <br> with a passion for creating responsive and user-friendly interfaces <br> website.</p>
+            <a href="#Contact" class="cts">Contact Me</a>
+          </div>
+      </article>
+    </section>
+
+  <!-- About Section -->
+    <section id="About">
+      <article class="about">
+        <h2>About Me</h2>
+        <div class="row">
+          <div class="about-img">
+            <img src="img/profile.png" alt="Profile">
+          </div>
+          <div class="content">
+            <h3>Hello</h3>
+            <p>I am a student with a strong interest in front-end web development. Currently, I am learning basic programming languages such as HTML, CSS, and JavaScript to enhance my skills in creating appealing and responsive user interfaces. I am passionate about continuously learning the latest technologies in web development and aspire to build a career in this field.</p>
+            <a href="https://drive.google.com/drive/folders/12JPDlM8eNjZ1vxoN-x_cTHYsI9TZ2z7k?usp=drive_link" class="cta" target="_blank">My Resume</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+  <!-- Project Section -->
+    <section id="Project">
+      <article class="project">
+        <h2>My Project</h2>
+        <p>Here're some of my project that showcases an innovative web application designed to enchance user experience. <br> you can find the source code below—just click the icon number.</p>
+        <div class="work">
+          <div class="container">
+            <input class="input" type="radio" name="slide" id="p1" >
+            <label for="p1" class="card">
+              <div class="row">
+                <div class="icon">1</div>
+                <div class="description">
+                  <h4>Fresh Harvest</h4>
+                  <a href="https://github.com/nitantla/project-website-healtyfood" target="_blank">Source Code</a>
+                </div>
+              </div>
+            </label>
+            <input class="input" type="radio" name="slide" id="p2" >
+            <label for="p2" class="card">
+              <div class="row">
+                <div class="icon">2</div>
+                <div class="description">
+                  <h4>Funflower</h4>
+                  <a href="https://github.com/nitantla/project-website-funFlower" target="_blank">Source Code</a>
+                </div>
+              </div>
+            </label>
+            <input class="input" type="radio" name="slide" id="p3" >
+            <label for="p3" class="card">
+              <div class="row">
+                <div class="icon">3</div>
+                <div class="description">
+                  <h4>Login Form</h4>
+                  <a href="https://github.com/nitantla/Login-form" target="_blank">Source Code</a>
+                </div>
+              </div>
+            </label>
+          </div>
+        </div>
+      </article>
+    </section>
+
+  <!-- Contact Section -->
+    <section id="Contact">
+      <article class="contact">
+        <h2>Contact Us</h2>
+        <p>If you're interested in collaborating, have any questions, or just want to chat, feel free to reach out.</p>
+        <div class="row"> 
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3961.660466161602!2d107.6667283059194!3d-6.811089637680519!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68e082ef78b54d%3A0x5acf586455549722!2sWarung%20Es%20Krim%20Goreng%20Kang%20Oman!5e0!3m2!1sid!2sid!4v1727142704071!5m2!1sid!2sid" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="map" frameborder="0"></iframe>
+          <form action="">
+            <div class="input-group">
+              <i class="ri-user-line"></i>
+              <input type="text" name="name" id="name" placeholder="name" required>
+            </div>
+            <div class="input-group">
+              <i class="ri-mail-line"></i>
+              <input type="email" name="email" id="email" placeholder="email" required>
+            </div>
+            <div class="input-group">
+              <i class="ri-phone-line"></i>
+              <input type="tel" name="phone" id="phone" placeholder="Phone" required>
+            </div>
+            <button type="submit" class="btn">Send</button>
+          </form>
+        </div>
+      </article>
+    </section>
+  <!-- Aside -->
+    <section class="aside">
+      <aside class="social-media">
+        <ul>
+          <li><a href="#"><i class="ri-linkedin-line"></i></a></li>
+          <li><a href="https://www.instagram.com/anitantla7" target="_blank"><i class="ri-instagram-line"></i></a></li>
+          <li><a href=""><img src="img/logo.png" alt="logo"></a></li>
+          <li><a href="#"><i class="ri-twitter-line"></i></a></li>
+          <li><a href="#"><i class="ri-facebook-line"></i></a></li>
+        </ul>  
+      </aside>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="credit">
+      <p>Created by <a href="#">Anita Natalia</a>. | &copy; 2024</p>
+    </div>
+  </footer>
+
+  <!-- Javascript -->
+  <script src="script.js"></script>
+</body>
+</html>
